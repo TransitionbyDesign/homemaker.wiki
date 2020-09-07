@@ -9,6 +9,7 @@ These area a few from: https://themejam.gatsbyjs.org/showcase
 - https://gatsby-drupal-theme-app.netlify.app/ _# menu style_
 - https://ultronele.netlify.app/ _# a bit corporate but has nice "journey" aspect_
 
+More themes here, https://jamstackthemes.dev/ssg/gatsby/ so far seen none which stand out.
 
 # Other theme ideas
 
