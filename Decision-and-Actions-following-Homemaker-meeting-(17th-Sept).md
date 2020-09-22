@@ -22,7 +22,7 @@ Nick is going to have a first go at getting closer to Jas's design aspirations. 
     - Add video - with location for point and youtube link embed
     - Add audio - with location for point and audio file upload
     - Add polygon - with location for point and GEOJSON layer upload
- - Above relies on CF turning Lucy's content overview into a website structure and especially how content type pages link to other pages where relevant. See #19
+ - Above relies on CF turning Lucy's content overview into a website structure and especially how content type pages link to other pages where relevant. See [#19]
  - Each content type has a distinct icon (pen, play video triangle, musical note) which Jas will provide in two colours to reflect whether it's a problem or a solutions.
 
 # Timeline
@@ -39,8 +39,8 @@ It was agreed there may be a need for an extra iteration
 
 # Actions
 Decision and Actions following Homemaker meeting (17th Oct)
- - [ ] CF to give example data for each content type with demo of each (see #18)
- - [ ] CF to give website structure and links that are attached (see #19)
+ - [ ] CF to give example data for each content type with demo of each (see [#18])
+ - [ ] CF to give website structure and links that are attached (see [#19])
  - [ ] Nick to set up the forestry page
  - [ ] Nick to look into rounded edges of the leaflet pop ups, drop shadows and pop up windows
  - [ ] Nick to Look into sidebars
@@ -59,5 +59,7 @@ Decision and Actions following Homemaker meeting (17th Oct)
 [Iteration 3]: https://github.com/TransitionbyDesign/homemaker/milestone/3
 [Iteration 4]: https://github.com/TransitionbyDesign/homemaker/milestone/4
 [Iteration 5]: https://github.com/TransitionbyDesign/homemaker/milestone/5
+[#18]: https://github.com/TransitionbyDesign/homemaker/issues/18
+[#19]: https://github.com/TransitionbyDesign/homemaker/issues/19
 [waterfall project]: https://en.wikipedia.org/wiki/Waterfall_model
 [iterative design]: https://en.wikipedia.org/wiki/Iterative_design
