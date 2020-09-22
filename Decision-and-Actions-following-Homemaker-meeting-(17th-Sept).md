@@ -17,12 +17,12 @@ Nick is going to have a first go at getting closer to Jas's design aspirations. 
     - There could be an icon in the bottom right which recentres and zooms out the map to its original settings. It doesn't have to locate where the person is and zoom to it (non-essential).
     - Adjusting the look of the leaflet popups with square edges and utilising the colour scheme which Jas will send through. (Not going with the multiple pop up windows appearing at the same time). The pop up icon grows when you click it to show which one is highlighted at any one time
     - Each pop up has a 'Read more' button which links to a page with it's own URL for shareability. Ideally this new page would appear as an overlay as per Jas third mock up page but if that's tricky then it's own page
- - Forestry has four content types to add which appear in the forestry deashboard sidebar 
+ - Forestry has four content types to add which appear in the forestry dashboard sidebar 
     - Add text - with location for point
     - Add video - with location for point and youtube link embed
     - Add audio - with location for point and audio file upload
     - Add polygon - with location for point and GEOJSON layer upload
- - Above relies on CF turning Lucy's content overview into a website structure and especially how content type pages link to other pages where relevant.
+ - Above relies on CF turning Lucy's content overview into a website structure and especially how content type pages link to other pages where relevant. See #19
  - Each content type has a distinct icon (pen, play video triangle, musical note) which Jas will provide in two colours to reflect whether it's a problem or a solutions.
 
 # Timeline
@@ -39,8 +39,8 @@ It was agreed there may be a need for an extra iteration
 
 # Actions
 Decision and Actions following Homemaker meeting (17th Oct)
- - [ ] CF to give example data for each content type with demo of each
- - [ ] CF to give website structure and links that are attached
+ - [ ] CF to give example data for each content type with demo of each (see #18)
+ - [ ] CF to give website structure and links that are attached (see #19)
  - [ ] Nick to set up the forestry page
  - [ ] Nick to look into rounded edges of the leaflet pop ups, drop shadows and pop up windows
  - [ ] Nick to Look into sidebars
