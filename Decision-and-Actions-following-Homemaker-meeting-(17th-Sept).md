@@ -45,8 +45,8 @@ Decision and Actions following Homemaker meeting (17th Oct)
  - [ ] Nick to look into rounded edges of the leaflet pop ups, drop shadows and pop up windows
  - [ ] Nick to Look into sidebars
  - [ ] Nick to demo full screen map
- - [ ] Jas to send through updated mockups, colour codes and Klima
- - [ ] Jas to supply PNG and SVG for logos and placemarkers
+ - [x] Jas to send through updated mockups, colour codes and Klima
+ - [x] Jas to supply PNG and SVG for logos and placemarkers
  - [ ] Jas to set up a GitHub account
 
  - [ ] CF to add JL as a contributor
