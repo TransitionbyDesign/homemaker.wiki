@@ -27,10 +27,15 @@ Nick is going to have a first go at getting closer to Jas's design aspirations. 
 
 # Timeline
 
- - Iteration 2 - finishes at the end of this week.
- - Iteration 3 - 21st September to 2nd October
- - Iteration 4 - 5th October to 16th October
- - NEW Iteration 5 - 19th October to 30th October
+It was agreed there may be a need for an extra iteration
+
+ - [Iteration 1] - has passed (11th September)
+ - [Iteration 2] - finishes at the end of this week (18th September)
+ - [Iteration 3] - 21st September to 2nd October
+ - [Iteration 4] - 5th October to 16th October
+ - NEW [Iteration 5] - 19th October to 30th October
+
+*[Note that iterations are time-boxed development cycles, as per [iterative design], and not intended as stages or milestones in the style of [waterfall project]]*
 
 # Actions
 Decision and Actions following Homemaker meeting (17th Oct)
@@ -47,5 +52,12 @@ Decision and Actions following Homemaker meeting (17th Oct)
  - [ ] CF to add JL as a contributor
  - [ ] Ask NS whether he can use Gradients - can he use CSS
  - [ ] Ask NS whether the icon can go bigger
-****
 
+
+[Iteration 1]: https://github.com/TransitionbyDesign/homemaker/milestone/1
+[Iteration 2]: https://github.com/TransitionbyDesign/homemaker/milestone/2
+[Iteration 3]: https://github.com/TransitionbyDesign/homemaker/milestone/3
+[Iteration 4]: https://github.com/TransitionbyDesign/homemaker/milestone/4
+[Iteration 5]: https://github.com/TransitionbyDesign/homemaker/milestone/5
+[waterfall project]: https://en.wikipedia.org/wiki/Waterfall_model
+[iterative design]: https://en.wikipedia.org/wiki/Iterative_design
