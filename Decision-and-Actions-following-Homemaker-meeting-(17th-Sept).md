@@ -50,8 +50,8 @@ Decision and Actions following Homemaker meeting (17th Oct)
  - [ ] Jas to set up a GitHub account
 
  - [ ] CF to add JL as a contributor
- - [ ] Ask NS whether he can use Gradients - can he use CSS
- - [ ] Ask NS whether the icon can go bigger
+ - [x] Ask NS whether he can use Gradients - can he use CSS
+ - [x] Ask NS whether the icon can go bigger
 
 
 [Iteration 1]: https://github.com/TransitionbyDesign/homemaker/milestone/1
